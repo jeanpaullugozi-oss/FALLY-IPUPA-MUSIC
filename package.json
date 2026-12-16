@@ -1,0 +1,16 @@
+{
+  "name": "fally-ipupa-music",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FALLY IPUPA MUSIC - application PWA et Android",
+  "scripts": {
+    "build": "echo \"Application web statique prête pour Capacitor\""
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
