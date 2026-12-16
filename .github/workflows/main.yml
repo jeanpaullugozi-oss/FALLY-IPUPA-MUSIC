@@ -2,7 +2,7 @@ name: Construire APK Android
 
 on:
   push:
-    branches: [main]
+    branches: [principal]
   workflow_dispatch:
 
 permissions:
@@ -56,4 +56,3 @@ jobs:
           name: FALLY-IPUPA-MUSIC-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
-          
